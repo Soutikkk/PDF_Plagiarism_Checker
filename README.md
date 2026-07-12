@@ -56,12 +56,6 @@ Place any plain text documents (`.txt`) you want to compare against in the `refe
 
 ---
 
-## Usage
-
-Run the script from your terminal:
-```bash
-python plagiarism_checker.py
-```
 
 ### Prompt Instructions:
 1. **Reference directory**: Press `Enter` to use the default `reference_docs` directory, or type a custom path.
